@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #fde7f0;
+}
+
+/* APP */
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  background: #ffffff;
+  padding: 30px 20px;
+  box-shadow: 2px 0 20px rgba(0,0,0,0.05);
+}
+
+.sidebar h2 {
+  color: #e75480;
+  margin-bottom: 30px;
+}
+
+.menu {
+  background: #fde7f0;
+  padding: 14px;
+  border-radius: 16px;
+  color: #e75480;
+  font-weight: 600;
+}
+
+.menu small {
+  display: block;
+  font-size: 11px;
+  margin-top: 4px;
+  color: #b85c7a;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 32px;
+}
+
+.main h1 {
+  color: #e75480;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* CARD */
+.card {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(231,84,128,0.18);
+  margin-bottom: 16px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+}
+
+form input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 10px;
+  border: 1px solid #f3a6c8;
+}
+
+form button {
+  background: #e75480;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* FILTERS */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.status-filter button {
+  background: #fde7f0;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 12px;
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+.status-filter .active {
+  background: #e75480;
+  color: #fff;
+}
+
+.date-filter input {
+  padding: 6px 10px;
+  border-radius: 12px;
+  border: 1px solid #f3a6c8;
+}
+.date-filter {
+  display: flex;
+  gap: 8px;
+}
+
+.date-filter input {
+  padding: 6px 10px;
+  border-radius: 12px;
+  border: 1px solid #f3a6c8;
+}
+
+#reset-date {
+  background: #fde7f0;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #e75480;
+}
+
+/* TASK LIST */
+.task-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.task-card {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.task-card.done {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+.task-card h4 {
+  margin-bottom: 6px;
+}
+
+.task-card small {
+  color: #888;
+}
+
+.task-actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.task-actions button {
+  border: none;
+  background: none;
+  color: #e75480;
+  font-size: 16px;
+  cursor: pointer;
+}
